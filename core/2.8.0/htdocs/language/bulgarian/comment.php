@@ -43,3 +43,6 @@ define('_CM_COMNOCOM', 'Деактивирайте коментарите');
 define('_CM_USER', 'Име');
 define('_CM_EMAIL', 'Електронна поща');
 define('_CM_URL', 'Уебсайт');
+
+// ---- scaffolded for [bulgarian] from english/htdocs/language/english/comment.php ----
+define('_CM_COMPOSTNG', 'Коментарът не можа да бъде запазен.');

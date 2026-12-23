@@ -47,3 +47,8 @@ define('_BANNERS_NO_FLASH', '>Съжаляваме, Flash (.swf) файлове�
 
 //2.7.1 backfilled translations
 define('_BANNERS_LOGGEDOUT', 'Излязохте от рекламния панел');
+
+// ---- scaffolded for [bulgarian] from english/htdocs/language/english/banners.php ----
+define('_BANNERS_LOGOUT_CONFIRM', 'Да излезете ли от клиентската зона за банери?');
+define('_BANNERS_LOGGED_OUT', 'Излязохте от клиентската зона за банери.');
+define('_BANNERS_SEND_STATS_CONFIRM', 'Да се изпрати ли статистиката за банер %d на имейл адреса на вашия профил?');

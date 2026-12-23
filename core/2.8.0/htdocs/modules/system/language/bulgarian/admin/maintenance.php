@@ -63,3 +63,7 @@ define('_AM_SYSTEM_MAINTENANCE_CHOICE2', 'Провери таблица(и)');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE4', 'Анализирай таблица(и)');
 define('_AM_SYSTEM_MAINTENANCE_DUMP_RECORDS', 'запис(и)');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE1', 'Оптимизирай таблица(и)');
+
+// ---- scaffolded for [bulgarian] from english/htdocs/modules/system/language/english/admin/maintenance.php ----
+define('_AM_SYSTEM_MAINTENANCE_DUMP_DIR_UNSAFE', 'Директорията за дъмпа не можа да бъде създадена или защитена, затова не беше записан дъмп.');
+define('_AM_SYSTEM_MAINTENANCE_DUMP_CHMOD_FAILED', 'Дъмпът беше записан, но правата за достъп до него не можаха да бъдат ограничени само до собственика (0600). Проверете файла, преди да го оставите на сървъра.');

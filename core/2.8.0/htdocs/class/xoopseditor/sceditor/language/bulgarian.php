@@ -39,3 +39,9 @@ define('_XOOPS_EDITOR_SCEDITOR_WIDTH_PROMPT', 'Ширина:');
 define('_XOOPS_EDITOR_SCEDITOR_HEIGHT_PROMPT', 'Височина:');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI', 'Wiki връзка');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI_PROMPT', 'Wiki страница:');
+
+// ---- scaffolded for [bulgarian] from english/htdocs/class/xoopseditor/sceditor/language/english.php ----
+define('_XOOPS_EDITOR_SCEDITOR_MP3', 'MP3 аудио');
+define('_XOOPS_EDITOR_SCEDITOR_MP3_PROMPT', 'MP3 URL (https://.../file.mp3):');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_FAILED', 'Изображението не можа да бъде качено:');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_TOOBIG', 'Изображението е по-голямо, отколкото позволява тази категория изображения.');

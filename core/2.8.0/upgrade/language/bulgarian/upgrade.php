@@ -37,3 +37,6 @@ define('_CONTINUE', 'Продължи');
 define('XOOPS_ERROR_ENCOUNTERED', 'Грешка');
 define('XOOPS_ERROR_SEE_BELOW', 'Вижте по-долу за съобщения.');
 define('_FILE_ACCESS_ERROR', 'Няма достъп до файла %s');
+
+// ---- scaffolded for [bulgarian] from english/upgrade/language/english/upgrade.php ----
+define('_TOGGLE_NAVIGATION', 'Превключване на навигацията');

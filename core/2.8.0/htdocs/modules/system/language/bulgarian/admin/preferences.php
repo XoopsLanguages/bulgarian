@@ -136,8 +136,7 @@ define('_MD_AM_METADESC', 'Мета описание');
 define('_MD_AM_METADESCDSC', 'Мета тагът за описание е общо описание на това, което се съдържа във вашата уеб страница');
 define('_MD_AM_METAFOOTER', 'Мета тагове и долен колонтитул');
 define('_MD_AM_FOOTER', 'Долен колонтитул');
-define('_MD_AM_FOOTERDSC', 'Be sure to type links in full path starting from http:
-define("_MD_AM_CENSOR","Word Censoring Options');
+define('_MD_AM_FOOTERDSC', 'Не забравяйте да въвеждате връзките с пълния път, започващ с http://, в противен случай връзките няма да работят правилно на страниците на модулите.');
 define('_MD_AM_CENSOR', 'Опции за цензура на думи');
 define('_MD_AM_DOCENSOR', 'Да се включи цензурирането на нежелани думи?');
 define('_MD_AM_DOCENSORDSC', 'Думите ще бъдат цензурирани, ако тази опция е активирана. Тази опция може да бъде изключена за подобрена скорост на сайта.');
@@ -313,3 +312,33 @@ define('_MD_AM_TWOFACTORMODEDSC', '„Изключено“ поставя на 
 define('_MD_AM_TWOFACTORMODE_OFF', 'Изключено (на пауза)');
 define('_MD_AM_TWOFACTORMODE_OPTIONAL', 'По избор');
 
+
+// ---- scaffolded for [bulgarian] from english/htdocs/modules/system/language/english/admin/preferences.php ----
+define('_MD_AM_EDITORS', 'Редактори');
+define('_MD_AM_SCEDITOR_TOOLBAR', 'Бутони на лентата с инструменти на SCEditor');
+define('_MD_AM_SCEDITOR_TOOLBARDSC', 'Бутони, показвани в лентата с инструменти на SCEditor. Те запазват стандартния си ред и групиране; премахнете отметката на бутон, за да го скриете. Бутонът mp3 се появява само докато разширението mp3 е включено в config.php на textsanitizer (xoops_data/configs/textsanitizer/).');
+define('_MD_AM_SCEDITOR_PLUGINS', 'Добавки за SCEditor');
+define('_MD_AM_SCEDITOR_PLUGINSDSC', 'Незадължителни добавки за SCEditor, които да се зареждат: autosave (възстановява неизпратен текст), autoyoutube (превръща поставени YouTube връзки във видеа), plaintext (поставяне като обикновен текст), undo (история на отмяна/повтаряне).');
+define('_MD_AM_SCEDITOR_EMOTICONS', 'Да се разрешат ли емотикони в SCEditor?');
+define('_MD_AM_SCEDITOR_EMOTICONSDSC', 'Показва бутона за емотикони и превръща кодовете на усмихнатите лица в изображения при писане. Емотиконите идват от Система > Усмивки.');
+define('_MD_AM_SCEDITOR_RESIZE', 'Да се разреши ли преоразмеряването на SCEditor?');
+define('_MD_AM_SCEDITOR_RESIZEDSC', 'Позволява на потребителите да дърпат долния ръб, за да променят размера на редактора.');
+define('_MD_AM_SCEDITOR_AUTOEXPAND', 'SCEditor да расте със съдържанието си?');
+define('_MD_AM_SCEDITOR_AUTOEXPANDDSC', 'Автоматично увеличава височината на редактора, когато текстът нараства.');
+define('_MD_AM_SCEDITOR_SPELLCHECK', 'Да се включи ли проверката на правописа в SCEditor?');
+define('_MD_AM_SCEDITOR_SPELLCHECKDSC', 'Използва проверката на правописа на браузъра по време на писане.');
+define('_MD_AM_SCEDITOR_WIDTH', 'Ширина на SCEditor');
+define('_MD_AM_SCEDITOR_WIDTHDSC', 'Ширина по подразбиране, например 100% или 600px. Модул, който задава собствена ширина, я запазва.');
+define('_MD_AM_SCEDITOR_HEIGHT', 'Височина на SCEditor');
+define('_MD_AM_SCEDITOR_HEIGHTDSC', 'Височина по подразбиране, например 400px. Модул, който задава собствена височина, я запазва.');
+define('_MD_AM_SCEDITOR_DRAGDROPCAT', 'Категория за изображения, пуснати в SCEditor');
+define('_MD_AM_SCEDITOR_DRAGDROPCATDSC', 'ID на категорията изображения, която получава изображенията, пуснати или поставени в редактора (вижте Система > Изображения). 0 изключва това. Само влезли потребители, които могат да качват в тази категория, могат да пускат изображения.');
+
+// XOOPS 2.8.0
+define('_MD_AM_SAMESITE_LAX', 'Lax');
+define('_MD_AM_SAMESITE_STRICT', 'Strict');
+define('_MD_AM_SAMESITE_NONE', 'None');
+define('_MD_AM_MAILER_SMTP', 'SMTP');
+define('_MD_AM_MAILER_SMTPAUTH', 'SMTPAuth');
+define('_MD_AM_MAILER_QMAIL', 'qmail');
+define('_MD_AM_MODULE_THEME_SITE', '— По подразбиране за сайта —');

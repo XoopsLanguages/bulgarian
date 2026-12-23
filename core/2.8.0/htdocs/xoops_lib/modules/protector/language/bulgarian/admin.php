@@ -11,7 +11,7 @@ define('_AM_TH_АГЕНТ', 'AGENT');
 define('_AM_TH_TYPE', 'Тип');
 define('_AM_TH_DESCRIPTION', 'Описание');
 define('_AM_TH_BADIPS','Лоши IP адреси<br><br><span style="font-weight:normal;">Напишете всеки IP ред<br>празен означава, че всички IP адреси са разрешени</span>');
-define('_AM_TH_GROUP1IPS','Разрешени IP адреси за група=1<br><br><span style="font-weight:normal;">Напишете всеки IP ред.<br>192.168. означава 192.168.*<br>празно означава, че всички IP адреси са разрешени</span>');
+define('_AM_TH_GROUP1IPS','Разрешени IP адреси за Група=1<br><br><span style="font-weight:normal;">Въведете по един адрес или префикс на ред. Префиксите завършват с точка или двоеточие (192.168. или 2001:db8:).<br>Включете текущия си IP или оставете празно, за да разрешите всички IP адреси.</span>');
 define('_AM_LABEL_COMPACTLOG', 'Компактен дневник');
 define('_AM_BUTTON_COMPACTLOG', 'Компактирай!');
 define('_AM_JS_COMPACTLOGCONFIRM', 'Дублираните (IP, Тип) записи ще бъдат премахнати');
@@ -71,3 +71,6 @@ define('_AM_ADMINSTATS_LAST_HOUR', 'Последния час');
 
 //2.7.1 backfilled translations
 define('_AM_TH_AGENT', 'AGENT');
+
+// ---- scaffolded for [bulgarian] from english/htdocs/xoops_lib/modules/protector/language/english/admin.php ----
+define('_AM_MSG_GROUP1IPSINVALID', 'Нито един от списъците не беше запазен. Въведете валидни адреси или префикси за Група 1, които включват текущия ви IP, или оставете полето празно, за да разрешите всички IP адреси.');

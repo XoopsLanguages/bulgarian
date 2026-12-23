@@ -129,3 +129,7 @@ define('_MODERN_MOD_LINKS', 'Връзки');
 
 // -- Charts: Dataset Labels --
 define('_MODERN_ITEMS', 'Елементи');
+
+// ---- scaffolded for [bulgarian] from english/htdocs/modules/system/themes/modern/language/english/main.php ----
+define('_MODERN_COMPOSER_ADVISORIES_NONE', 'Никое публикувано известие за сигурност не засяга инсталирана версия (проверено с Packagist).');
+define('_MODERN_COMPOSER_ADVISORIES_UNAVAILABLE', 'Проверката за известия за сигурност не е налична.');

@@ -56,3 +56,9 @@ define('_OXYGEN_HELP_DESC_3', 'Ако имате нужда от повече п
 
 //2.7.0
 define('_OXYGEN_COMPOSER_PACKAGES', 'Composer пакети');
+
+// ---- scaffolded for [bulgarian] from english/htdocs/modules/system/themes/transition/language/english/admin.php ----
+define('_OXYGEN_EDITORS', 'Редактори');
+define('_OXYGEN_DARK_MODE', 'Тъмен режим');
+define('_OXYGEN_COMPOSER_ADVISORIES_NONE', 'Никое публикувано известие за сигурност не засяга инсталирана версия (проверено с Packagist).');
+define('_OXYGEN_COMPOSER_ADVISORIES_UNAVAILABLE', 'Проверката за известия за сигурност не е налична.');

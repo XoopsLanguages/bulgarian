@@ -48,3 +48,13 @@ define('_MB_SYSTEM_WAITING_CONTENT_DEPRECATED', 'Блокът „Чакащо с
 
 //2.7.1 backfilled translations
 define('_MB_SYSTEM_BLOCK_HEIGHT', 'Височина на блока (редове)');
+
+// XOOPS 2.8.0
+define('_MB_SYSTEM_LANGUAGE_SWITCHER', 'Език');
+define('_MB_SYSTEM_LANGUAGE_DISPLAY', 'Показване на езика');
+define('_MB_SYSTEM_LANGUAGE_FLAGS', 'Мрежа от знамена');
+define('_MB_SYSTEM_LANGUAGE_BOTH', 'Знамена и оригинални имена');
+define('_MB_SYSTEM_LANGUAGE_NAMES', 'Само оригинални имена');
+define('_MB_SYSTEM_LANGUAGE_DROPDOWN', 'Падащ списък');
+define('_MB_SYSTEM_LANGUAGE_COLUMNS', 'Колони (1–12)');
+define('_MB_SYSTEM_LANGUAGE_SIZE', 'Ширина на знамето в пиксели (16–48)');

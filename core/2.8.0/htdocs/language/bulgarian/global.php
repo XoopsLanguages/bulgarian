@@ -276,3 +276,11 @@ if (!defined('_TEXT_DIRECTION')) {
 if (!defined('_RTL')) {
     define('_RTL', _TEXT_DIRECTION === 'rtl' ? '1' : '0');
 }
+
+// ---- scaffolded for [bulgarian] from english/htdocs/language/english/global.php ----
+define('_SHOW_PASSWORD', 'Показване на паролата');
+define('_HIDE_PASSWORD', 'Скриване на паролата');
+define('_XOBJ_ERR_LEVEL_UNREADABLE', 'Профилът не беше запазен: текущото му ниво не можа да бъде прочетено. Моля, опитайте отново.');
+define('_XOBJ_ERR_LEVEL_DEVICES', 'Профилът не беше активиран: запомнените му устройства не можаха да бъдат забравени. Моля, опитайте отново.');
+define('_XOBJ_ERR_LEVEL_CHANGED', 'Профилът не беше запазен: нивото му е било променено междувременно от някой друг. Заредете профила отново и опитайте пак.');
+define('_XOBJ_ERR_LEVEL_NOT_SAVED', 'Профилът не можа да бъде запазен.');

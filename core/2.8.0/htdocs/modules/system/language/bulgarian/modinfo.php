@@ -79,7 +79,7 @@ define('_MI_DEFAULT_NOTIFICATION_METHOD_PM', 'Лично съобщение');
 define('_MI_SYSTEM_MENUS_ACTIVE', 'Активиране на системата от менюта');
 define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'Активирайте вградената система за управление на менюто за навигация в сайта');
 
-//2.8.0
+// XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'Активиране на администрацията на езиците');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'Управлявайте регистъра на локали, езиковите пакети, проверките за изправност и заместванията на преводите на сайта.');
 define('_MI_SYSTEM_BNAME14', 'Превключвател на езици');
