@@ -82,4 +82,5 @@ define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'Активирайте вградена�
 // XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'Активиране на администрацията на езиците');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'Управлявайте регистъра на локали, езиковите пакети, проверките за изправност и заместванията на преводите на сайта.');
+define('_MI_SYSTEM_PREFERENCE_BROWSER_LANGUAGE', 'Начало на езика на браузъра');
 define('_MI_SYSTEM_BNAME14', 'Превключвател на езици');

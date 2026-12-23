@@ -2,7 +2,7 @@
 
 define('_AM_SYSTEM_LANGUAGES_FLAG', 'Флаг (по избор)');
 define('_AM_SYSTEM_LANGUAGES_FLAG_NONE', 'Автоматичен флаг (на базата на езика)');
-define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'Флагът се присвоява автоматично. Изберете локален PNG от изображения/флагове, за да го замените, или изчистете името на файла, за да възстановите автоматичния избор.');
+define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'Флагът се присвоява автоматично. Изберете друг от images/flags или автоматичния флаг, за да се върнете към него.');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_TITLE', 'Изтегляне на резултатите');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_INSTALLED', 'Изтеглено и инсталирано');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_DOWNLOADED', 'ZIP изпратен до браузъра (не е инсталиран)');
@@ -160,6 +160,8 @@ define('_AM_SYSTEM_LANGUAGES_BLOCK_RESULT', '%d изходните файлов�
 define('_AM_SYSTEM_LANGUAGES_BLOCK_CODE', 'Визуализация на кода');
 define('_AM_SYSTEM_LANGUAGES_FILTER', 'Филтрирайте по име или код на език');
 define('_AM_SYSTEM_LANGUAGES_SELECTED', 'Избрано (включително скрити редове):');
+define('_AM_SYSTEM_LANGUAGES_BROWSER', 'Показване на новите посетители на езика на техния браузър, ако е активиран тук');
+define('_AM_SYSTEM_LANGUAGES_BROWSER_HELP', 'В противен случай новите посетители виждат езика по подразбиране. Блокът за език и езикът в потребителския профил винаги имат предимство.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE', 'Изчистване на кеша за превод');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE_TIPS', 'Опресняване на преводите след ръчни редакции. Също така изчиства целия изобразен изходен кеш на Smarty.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGED', 'Изчистени кешове за превод и изобразен Smarty изход.');
